@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f7f7f7;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #002b5b;
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+.social-links a {
+  color: #f7f7f7;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+.section {
+  max-width: 900px;
+  margin: 3rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section h2 {
+  color: #002b5b;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #002b5b;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+ul {
+  list-style: none;
+}
+
+ul li {
+  margin: 0.5rem 0;
+}
+
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.5rem;
+}
+
+.skills-list li {
+  background: #e6eef7;
+  padding: 0.5rem;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.project h3 {
+  color: #003366;
+  margin-bottom: 0.3rem;
+}
+
+footer {
+  background-color: #002b5b;
+  color: white;
+  text-align: center;
+  padding: 1.2rem;
+  margin-top: 2rem;
+}
+
